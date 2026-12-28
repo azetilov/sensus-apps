@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "SensusCarPlay (car-audio test)",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000E9",
+      "name": "SensusCarPlay",
+      "version": "0.15.1-alpha",
+      "versionCode": 27,
+      "summary": "Test of an own CarPlay receiver with a second screen. Based on LIVI.",
+      "author": "SensusPlay",
+      "url": "packages/0x000000E9-0.15.1-alpha.zip",
+      "size": 276969,
+      "sha256": "8ee6880657a8dba509de71416e386bf228db0b93457bfe235cdcd7776d0e992d",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
